@@ -1,7 +1,7 @@
-# Civic Issue Reporting System
+# Local Problem Reporting and Resolution Platform
 
 ## About the Project
-The Civic Issue Reporting System is a Python-based application developed during my Python Programming Internship at the Andhra Pradesh State Skill Development Corporation (APSSDC).
+The Local Problem Reporting and Resolution Platform is a Python-based application developed during my Python Programming Internship at the Andhra Pradesh State Skill Development Corporation (APSSDC).
 
 It helps citizens report local community problems and allows administrators to manage complaints, track their progress, and review user feedback.
 
@@ -29,7 +29,7 @@ It helps citizens report local community problems and allows administrators to m
 - Classes and Objects
 
 ## Project Structure
-- `civic_issue_reporting_system.py` – Main application
+- `local_problem_reporting_and_resolution_platform.py` – Main application
 - `images/` – Complaint images
 - Text files – Automatically generated for storing application records
 
@@ -40,7 +40,7 @@ It helps citizens report local community problems and allows administrators to m
 4. Run:
 
 ```bash
-python civic_issue_reporting_system.py
+python local_problem_reporting_and_resolution_platform.py
 ```
 
 ## Acknowledgement
